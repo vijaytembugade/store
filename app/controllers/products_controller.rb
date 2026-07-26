@@ -12,7 +12,7 @@ class ProductsController < ApplicationController
   end
 
   def create
-    CreateProductJob.perform(**product_params.to_h.symbolize_keys)
+    CreateProductJob.perform_async(product_params.to_hash)
     redirect_to products_path, notice: "Product creation has been queued."
     # if product_params[:by_queue] == "true"
     #   ProductCreationJob.perform_later(**product_params.to_h.symbolize_keys)

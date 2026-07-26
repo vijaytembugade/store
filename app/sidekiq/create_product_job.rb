@@ -1,8 +1,11 @@
 class CreateProductJob
   include Sidekiq::Job
 
-  def perform(name:, details: nil)
-    # Do something
-    Product.create!(name: name, details: details)
+  def perform(params)
+    Product.create!(
+      name: params["name"],
+      details: params["details"],
+      inventory_count: params["inventory_count"]
+    )
   end
 end

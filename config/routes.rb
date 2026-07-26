@@ -1,5 +1,6 @@
 require "solid_queue_monitor"
 require "sidekiq/web" # require the web UI
+require "sidekiq/cron/web"
 
 
 Rails.application.routes.draw do
