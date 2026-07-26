@@ -1,0 +1,13 @@
+<h1>Products</h1>
+
+<%= link_to "New product", new_product_path %>
+
+
+<div id="products">
+  <ol>
+  <%  @products.each do |product| %>
+      <li><%= link_to product.name, product_path(product) %></li>
+  <% end %>
+  </ol>
+</div>
+
