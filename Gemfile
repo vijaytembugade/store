@@ -72,4 +72,4 @@ gem "sidekiq", "~> 8.1"
 gem "sidekiq-cron", "~> 2.0"
 
 # Redis client for caching and background jobs
-gem "redis", "~> 5.0"
+gem "redis", "~> 6.0"
